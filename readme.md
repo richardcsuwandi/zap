@@ -21,4 +21,4 @@ uv sync
 
 ## Citation
 
-If you use this code in your research, please cite the corresponding paper.
+If you use this code in your research, please cite our corresponding paper.
